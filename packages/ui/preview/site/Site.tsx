@@ -110,6 +110,7 @@ export function Site({ path, base }: { path: string; base: string }) {
   const [menuOpen, setMenuOpen] = useState(false);
   // Read stored choices after hydration so server and client markup match.
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- intentional post-hydration sync
     setNight(readStored("pl-theme") === "night");
     setSurface(readStored("pl-surface") === "white" ? "white" : "porcelain");
   }, []);

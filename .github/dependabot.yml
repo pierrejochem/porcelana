@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # typescript-eslint supports TypeScript <6.1. Lift this when it supports newer versions.
+      - dependency-name: typescript
+        versions: [">=6.1.0"]
     groups:
       radix:
         patterns: ["radix-ui", "@radix-ui/*"]
