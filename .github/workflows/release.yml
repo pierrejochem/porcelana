@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
       # No registry-url here: setup-node would write an .npmrc token line that overrides OIDC.
       - uses: actions/setup-node@v4
         with:
