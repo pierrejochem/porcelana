@@ -1,5 +1,11 @@
 # @porcelana/ui
 
+## 0.2.1
+
+### Patch Changes
+
+- [#15](https://github.com/pierrejochem/porcelana/pull/15) [`8c6355c`](https://github.com/pierrejochem/porcelana/commit/8c6355c7d0cf27a6ab11c71d1d250263d5e9b997) Thanks [@dependabot](https://github.com/apps/dependabot)! - Controllable components no longer write a ref during render when syncing `onChange`.
+
 ## 0.2.0
 
 ### Minor Changes
