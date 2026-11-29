@@ -1,4 +1,4 @@
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useInsertionEffect, useRef, useState } from "react";
 
 /** State that can be controlled (value + onChange) or uncontrolled (defaultValue). */
 export function useControllableState<T>(
@@ -10,7 +10,10 @@ export function useControllableState<T>(
   const controlled = value !== undefined;
   const current = controlled ? value : internal;
   const onChangeRef = useRef(onChange);
-  onChangeRef.current = onChange;
+  // Keep the latest onChange without writing the ref during render.
+  useInsertionEffect(() => {
+    onChangeRef.current = onChange;
+  });
 
   const set = useCallback(
     (next: T) => {
