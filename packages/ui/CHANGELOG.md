@@ -1,5 +1,11 @@
 # @porcelana/ui
 
+## 0.2.2
+
+### Patch Changes
+
+- [#28](https://github.com/pierrejochem/porcelana/pull/28) [`0b3e5ca`](https://github.com/pierrejochem/porcelana/commit/0b3e5ca6c5d2f4d5a077691e01a16eee2e37c0ce) Thanks [@dependabot](https://github.com/apps/dependabot)! - Bump react-day-picker from 9.14.0 to 10.0.2.
+
 ## 0.2.1
 
 ### Patch Changes
