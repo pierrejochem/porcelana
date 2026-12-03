@@ -6,3 +6,4 @@ onlyBuiltDependencies:
 
 overrides:
   esbuild: "^0.28.2"
+  cross-spawn: "^7.1.0"
