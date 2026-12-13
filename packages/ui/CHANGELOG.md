@@ -1,5 +1,11 @@
 # @porcelana/ui
 
+## 0.2.4
+
+### Patch Changes
+
+- [#34](https://github.com/pierrejochem/porcelana/pull/34) [`943c7b8`](https://github.com/pierrejochem/porcelana/commit/943c7b8675923c8ad4c0ebb7565a03c87454d538) Thanks [@dependabot](https://github.com/apps/dependabot)! - Require `radix-ui` ^1.8.3.
+
 ## 0.2.3
 
 ### Patch Changes
