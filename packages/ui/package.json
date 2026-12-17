@@ -87,7 +87,7 @@
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
     "radix-ui": "^1.8.3",
-    "react-day-picker": "^10.0.2"
+    "react-day-picker": "^10.0.3"
   },
   "peerDependencies": {
     "react": "^18.2.0 || ^19.0.0",
